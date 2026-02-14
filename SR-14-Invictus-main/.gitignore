@@ -1,0 +1,39 @@
+# --- PYTHON BACKEND ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+backend/.env
+env/
+.venv/
+
+# Database (CRITICAL: Do not commit your local DB)
+*.db
+*.sqlite3
+backend/opsagent.db
+
+# Environment Variables (CRITICAL: Protect your API Keys)
+.env
+.env.local
+
+# Logs
+*.log
+
+# --- NODE / REACT FRONTEND ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build Output
+dist/
+build/
+
+# --- IDE / SYSTEM ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
